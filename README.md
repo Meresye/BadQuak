@@ -1,0 +1,2 @@
+# BadQuak
+Bad Quak is a simple and friendly web tool made to help people create BadUSB payloads without the usual complexity. Whether you’re working on Windows, Linux, or macOS, it lets you quickly build, customize, and experiment with scripts in an easy and intuitive way. It’s designed for learning, testing, and making USB automation more accessible to everyone. Support for iOS and Android is also planned for the future.
